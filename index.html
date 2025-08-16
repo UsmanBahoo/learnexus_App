@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnexus App</title>
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swa p" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/select2.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/png" href="./images/logo.svg">
+</head>
+<body>
+    <header class="lx-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="lx-header-content">
+                        <div class="lx-header-logo">
+                            <strong><a href="javascript:void(0)">
+                                <svg width="113" height="28" viewBox="0 0 113 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.1438 2.50035C20.1201 3.47666 20.1201 5.05957 19.1438 6.03588L15.2547 9.92497L13.487 8.1572L19.1438 2.50035Z" fill="#073D3D"/>
+                                    <path d="M19.1438 13.8143C20.1201 14.7906 20.1201 16.3736 19.1438 17.3499L13.487 11.693C12.5106 10.7167 12.5107 9.13351 13.487 8.1572L19.1438 13.8143Z" fill="#073D3D"/>
+                                    <path d="M2.5267 0.732233C3.50301 -0.244078 5.08593 -0.244078 6.06224 0.732233L9.95132 4.62132L8.18356 6.38909L2.5267 0.732233Z" fill="#073D3D"/>
+                                    <path d="M13.8405 0.732422C14.8168 -0.243889 16.3997 -0.243889 17.376 0.732423L11.7192 6.38927C10.7429 7.36558 9.15987 7.3654 8.18356 6.38909L13.8405 0.732422Z" fill="#073D3D"/>
+                                    <path d="M0.758966 17.3492C-0.217344 16.3729 -0.217344 14.79 0.758967 13.8137L4.64805 9.92459L6.41582 11.6924L0.758966 17.3492Z" fill="#073D3D"/>
+                                    <path d="M0.758981 6.03558C-0.21733 5.05927 -0.217329 3.47635 0.758982 2.50004L6.41584 8.1569C7.39215 9.13321 7.39213 10.716 6.41582 11.6924L0.758981 6.03558Z" fill="#073D3D"/>
+                                    <path d="M17.376 19.1171C16.3997 20.0934 14.8168 20.0934 13.8405 19.1171L9.95137 15.228L11.7191 13.4603L17.376 19.1171Z" fill="#073D3D"/>
+                                    <path d="M6.06219 19.1173C5.08588 20.0936 3.50296 20.0936 2.52665 19.1173L8.1835 13.4604C9.15981 12.4841 10.7428 12.484 11.7191 13.4603L6.06219 19.1173Z" fill="#073D3D"/>
+                                    <path d="M35.3085 16.4994V14.3144H29.0955V3.19943H26.5685V16.4994H35.3085Z" fill="#073D3D"/>
+                                    <path d="M43.1757 13.3074C42.9287 14.2194 42.1497 14.7134 40.9527 14.7134C39.4707 14.7134 38.4827 13.7254 38.3117 12.1864H45.3797C45.3987 11.9964 45.4177 11.7114 45.4177 11.3884C45.4177 9.10843 43.9737 6.77143 40.7627 6.77143C37.6277 6.77143 36.0697 9.14643 36.0697 11.6734C36.0697 14.1814 37.8177 16.6514 40.9527 16.6514C43.3087 16.6514 45.0947 15.3404 45.4557 13.3074H43.1757ZM40.7627 8.51943C42.1497 8.51943 42.9857 9.43143 43.0807 10.6474H38.3687C38.6157 9.20343 39.4517 8.51943 40.7627 8.51943Z" fill="#073D3D"/>
+                                    <path d="M50.8683 6.77143C48.3793 6.77143 46.7643 8.25343 46.6503 10.1534H48.7403C48.7783 9.29843 49.5193 8.51943 50.7543 8.51943C51.9893 8.51943 52.7113 9.18443 52.7113 10.1154C52.7113 10.4954 52.4833 10.7614 52.0083 10.7614H50.2413C48.0943 10.7614 46.6503 11.9204 46.6503 13.7824C46.6503 15.4354 47.9423 16.6514 49.8423 16.6514C51.2103 16.6514 52.3123 16.0244 52.7113 15.0744V16.4994H55.0103V10.3434C55.0103 8.17743 53.3003 6.77143 50.8683 6.77143ZM50.3933 14.9224C49.5193 14.9224 48.9113 14.4284 48.9113 13.6874C48.9113 12.8514 49.5763 12.3004 50.5643 12.3004H52.7113V12.4524C52.7113 13.8964 51.8563 14.9224 50.3933 14.9224Z" fill="#073D3D"/>
+                                    <path d="M62.8647 6.92343H61.7437C60.5087 6.92343 59.7677 7.39843 59.2927 8.61443V6.92343H56.9557V16.4994H59.2927V11.9774C59.2927 10.1534 59.8817 8.88043 61.3637 8.88043H62.8647V6.92343Z" fill="#073D3D"/>
+                                    <path d="M66.5476 16.4994V11.2744C66.5476 9.86843 67.4596 8.84243 68.7706 8.84243C69.9676 8.84243 70.7656 9.75443 70.7656 11.0654V16.4994H73.1026V10.5714C73.1026 8.32943 71.6966 6.77143 69.5306 6.77143C68.1626 6.77143 67.0796 7.36043 66.5476 8.40543V6.92343H64.2106V16.4994H66.5476Z" fill="#073D3D"/>
+                                    <path d="M81.788 13.3074C81.541 14.2194 80.762 14.7134 79.565 14.7134C78.083 14.7134 77.095 13.7254 76.924 12.1864H83.992C84.011 11.9964 84.03 11.7114 84.03 11.3884C84.03 9.10843 82.586 6.77143 79.375 6.77143C76.24 6.77143 74.682 9.14643 74.682 11.6734C74.682 14.1814 76.43 16.6514 79.565 16.6514C81.921 16.6514 83.707 15.3404 84.068 13.3074H81.788ZM79.375 8.51943C80.762 8.51943 81.598 9.43143 81.693 10.6474H76.981C77.228 9.20343 78.064 8.51943 79.375 8.51943Z" fill="#073D3D"/>
+                                    <path d="M90.2146 11.5024L93.4256 6.92343H90.8606L88.9606 9.67843L87.0416 6.92343H84.4956L87.6876 11.5024L84.2296 16.4994H86.7186L88.9606 13.3074L91.2026 16.4994H93.6726L90.2146 11.5024Z" fill="#073D3D"/>
+                                    <path d="M101.381 6.92343V12.1484C101.381 13.5544 100.469 14.5804 99.1578 14.5804C97.9798 14.5804 97.1628 13.6684 97.1628 12.3574V6.92343H94.8448V12.8514C94.8448 15.0934 96.2508 16.6514 98.3978 16.6514C99.7658 16.6514 100.849 16.0624 101.381 15.0174V16.4994H103.718V6.92343H101.381Z" fill="#073D3D"/>
+                                    <path d="M109.268 16.6514C111.51 16.6514 112.973 15.4734 112.973 13.6684C112.973 9.33643 107.653 11.6164 107.653 9.54543C107.653 8.89943 108.204 8.51943 109.04 8.51943C109.781 8.51943 110.598 8.97543 110.731 9.86843H112.859C112.764 8.00643 111.225 6.77143 108.983 6.77143C107.007 6.77143 105.544 7.94943 105.544 9.62143C105.544 13.6684 110.788 11.6354 110.788 13.7634C110.788 14.3334 110.18 14.7894 109.268 14.7894C108.223 14.7894 107.52 14.2194 107.425 13.3074H105.297C105.411 15.3594 106.95 16.6514 109.268 16.6514Z" fill="#073D3D"/>
+                                    </svg>
+                            </a></strong>
+                        </div>
+                        <div class="lx-header-user">
+                            <h6>Edwin Adenike</h6>
+                            <img src="images/header-user.png" alt="user">
+                            <div class="lx-logout">
+                                <div class="lx-logout-detail">
+                                    <a href="sign-in.html"><i class="fa-regular fa-power-off"></i>Logout</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="lx-main-description">
+                        <h6>Manage your learnexus marketing campaigns in one place.</h6>
+                        <div class="lx-selectapp">
+                            <select class="form-control lx-selectoption" id="lx-select"
+                                name="state" data-placeholder="Sort App by">
+                                <option label="Select status"></option>
+                                <option>Alabama</option>
+                                <option>Wyoming</option>
+                                <option>Alabama</option>
+                                <option>Wyoming</option>
+                                <option>Alabama</option>
+                                <option>Wyoming</option>
+                            </select>
+                        </div>
+                    </div>
+                    <ul class="lx-applist">
+                        <li>
+                            <div class="lx-appdetail">
+                                <div class="lx-app-logos">
+                                    <div class="lx-app-collapse">
+                                        <img src="images/app-img-01.png" alt="logo">
+                                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                        <img src="images/app-img-02.png" alt="logo">
+                                    </div>
+                                    <a href="javascript:void(0)" class="lx-delete-app"  data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-regular fa-trash-can"></i></a>
+                                </div>
+                                <div class="lx-app-content">
+                                    <em class="lx-app-tag lx-tag-active">Active</em>
+                                    <h5>Learnexus Linkedin Campaign 2023</h5>
+                                    <p>Idea is to create with in the platform so we can run any campaign with little few clicks.</p>
+                                    <ul class="lx-feature-list">
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last synced:</span>
+                                                <strong>Jun 27, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last campaign executed on:</span>
+                                                <strong>Apr 08, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-calendar"></i>
+                                                <span>Added on:</span>
+                                                <strong>Jan 04, 2023</strong>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <div class="lx-app-button">
+                                        <button class="lx-btn" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Edit App</button>
+                                        <button class="lx-btnvtwo">App Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="lx-appdetail">
+                                <div class="lx-app-logos">
+                                    <div class="lx-app-collapse">
+                                        <img src="images/app-img-01.png" alt="logo">
+                                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                        <img src="images/app-img-03.png" alt="logo">
+                                    </div>
+                                    <a href="javascript:void(0)" class="lx-delete-app"  data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-regular fa-trash-can"></i></a>
+                                </div>
+                                <div class="lx-app-content">
+                                    <em class="lx-app-tag lx-tag-inactive">Inactive</em>
+                                    <h5>Learnexus Linkedin Campaign 2023</h5>
+                                    <p>Idea is to create with in the platform so we can run any campaign with little few clicks.</p>
+                                    <ul class="lx-feature-list">
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last synced:</span>
+                                                <strong>Jun 27, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last campaign executed on:</span>
+                                                <strong>Apr 08, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-calendar"></i>
+                                                <span>Added on:</span>
+                                                <strong>Jan 04, 2023</strong>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <div class="lx-app-button">
+                                        <button class="lx-btn" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Edit App</button>
+                                        <button class="lx-btnvtwo">App Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="lx-appdetail">
+                                <div class="lx-app-logos">
+                                    <div class="lx-app-collapse">
+                                        <img src="images/app-img-01.png" alt="logo">
+                                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                        <img src="images/app-img-03.png" alt="logo">
+                                    </div>
+                                    <a href="javascript:void(0)" class="lx-delete-app" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-regular fa-trash-can"></i></a>
+                                </div>
+                                <div class="lx-app-content">
+                                    <em class="lx-app-tag lx-tag-active">Active</em>
+                                    <h5>Learnexus Linkedin Campaign 2023</h5>
+                                    <p>Idea is to create with in the platform so we can run any campaign with little few clicks.</p>
+                                    <ul class="lx-feature-list">
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last synced:</span>
+                                                <strong>Jun 27, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last campaign executed on:</span>
+                                                <strong>Apr 08, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-calendar"></i>
+                                                <span>Added on:</span>
+                                                <strong>Jan 04, 2023</strong>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <div class="lx-app-button">
+                                        <button class="lx-btn" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Edit App</button>
+                                        <button class="lx-btnvtwo">App Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="lx-appdetail">
+                                <div class="lx-app-logos">
+                                    <div class="lx-app-collapse">
+                                        <img src="images/app-img-01.png" alt="logo">
+                                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                        <img src="images/app-img-02.png" alt="logo">
+                                    </div>
+                                    <a href="javascript:void(0)" class="lx-delete-app" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-regular fa-trash-can"></i></a>
+                                </div>
+                                <div class="lx-app-content">
+                                    <em class="lx-app-tag lx-tag-inactive">Inactive</em>
+                                    <h5>Learnexus Linkedin Campaign 2023</h5>
+                                    <p>Idea is to create with in the platform so we can run any campaign with little few clicks.</p>
+                                    <ul class="lx-feature-list">
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last synced:</span>
+                                                <strong>Jun 27, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-arrows-rotate"></i>
+                                                <span>Last campaign executed on:</span>
+                                                <strong>Apr 08, 2023</strong>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="lx-feature-detail">
+                                                <i class="fa-light fa-calendar"></i>
+                                                <span>Added on:</span>
+                                                <strong>Jan 04, 2023</strong>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <div class="lx-app-button">
+                                        <button class="lx-btn" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Edit App</button>
+                                        <button class="lx-btnvtwo">App Details</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="lx-add-app">
+                            <div class="lx-add-newapp">
+                                <span><i class="fa-regular fa-plus"></i></span>
+                                <p>No app added to this slot yet click the button below to add a new app</p>
+                                <a class="lx-app-addbutton" data-bs-toggle="modal" href="#exampleModalToggle" role="button">Add New App <i class="fa-regular fa-plus"></i></a>                     
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="lx-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="lx-footer-details">
+                        <div class="lx-footer-logo">
+                            <span>All rights reserved by</span>
+                            <a href="javascript:void(0)">
+                                <svg width="113" height="20" viewBox="0 0 113 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.1438 2.50035C20.1201 3.47666 20.1201 5.05957 19.1438 6.03588L15.2547 9.92497L13.487 8.1572L19.1438 2.50035Z" fill="#073D3D"/>
+                                    <path d="M19.1438 13.8143C20.1201 14.7906 20.1201 16.3736 19.1438 17.3499L13.487 11.693C12.5106 10.7167 12.5107 9.13351 13.487 8.1572L19.1438 13.8143Z" fill="#073D3D"/>
+                                    <path d="M2.5267 0.732233C3.50301 -0.244078 5.08593 -0.244078 6.06224 0.732233L9.95132 4.62132L8.18356 6.38909L2.5267 0.732233Z" fill="#073D3D"/>
+                                    <path d="M13.8405 0.732422C14.8168 -0.243889 16.3997 -0.243889 17.376 0.732423L11.7192 6.38927C10.7429 7.36558 9.15987 7.3654 8.18356 6.38909L13.8405 0.732422Z" fill="#073D3D"/>
+                                    <path d="M0.758966 17.3492C-0.217344 16.3729 -0.217344 14.79 0.758967 13.8137L4.64805 9.92459L6.41582 11.6924L0.758966 17.3492Z" fill="#073D3D"/>
+                                    <path d="M0.758981 6.03558C-0.21733 5.05927 -0.217329 3.47635 0.758982 2.50004L6.41584 8.1569C7.39215 9.13321 7.39213 10.716 6.41582 11.6924L0.758981 6.03558Z" fill="#073D3D"/>
+                                    <path d="M17.376 19.1171C16.3997 20.0934 14.8168 20.0934 13.8405 19.1171L9.95137 15.228L11.7191 13.4603L17.376 19.1171Z" fill="#073D3D"/>
+                                    <path d="M6.06219 19.1173C5.08588 20.0936 3.50296 20.0936 2.52665 19.1173L8.1835 13.4604C9.15981 12.4841 10.7428 12.484 11.7191 13.4603L6.06219 19.1173Z" fill="#073D3D"/>
+                                    <path d="M35.3085 16.4994V14.3144H29.0955V3.19943H26.5685V16.4994H35.3085Z" fill="#073D3D"/>
+                                    <path d="M43.1757 13.3074C42.9287 14.2194 42.1497 14.7134 40.9527 14.7134C39.4707 14.7134 38.4827 13.7254 38.3117 12.1864H45.3797C45.3987 11.9964 45.4177 11.7114 45.4177 11.3884C45.4177 9.10843 43.9737 6.77143 40.7627 6.77143C37.6277 6.77143 36.0697 9.14643 36.0697 11.6734C36.0697 14.1814 37.8177 16.6514 40.9527 16.6514C43.3087 16.6514 45.0947 15.3404 45.4557 13.3074H43.1757ZM40.7627 8.51943C42.1497 8.51943 42.9857 9.43143 43.0807 10.6474H38.3687C38.6157 9.20343 39.4517 8.51943 40.7627 8.51943Z" fill="#073D3D"/>
+                                    <path d="M50.8683 6.77143C48.3793 6.77143 46.7643 8.25343 46.6503 10.1534H48.7403C48.7783 9.29843 49.5193 8.51943 50.7543 8.51943C51.9893 8.51943 52.7113 9.18443 52.7113 10.1154C52.7113 10.4954 52.4833 10.7614 52.0083 10.7614H50.2413C48.0943 10.7614 46.6503 11.9204 46.6503 13.7824C46.6503 15.4354 47.9423 16.6514 49.8423 16.6514C51.2103 16.6514 52.3123 16.0244 52.7113 15.0744V16.4994H55.0103V10.3434C55.0103 8.17743 53.3003 6.77143 50.8683 6.77143ZM50.3933 14.9224C49.5193 14.9224 48.9113 14.4284 48.9113 13.6874C48.9113 12.8514 49.5763 12.3004 50.5643 12.3004H52.7113V12.4524C52.7113 13.8964 51.8563 14.9224 50.3933 14.9224Z" fill="#073D3D"/>
+                                    <path d="M62.8647 6.92343H61.7437C60.5087 6.92343 59.7677 7.39843 59.2927 8.61443V6.92343H56.9557V16.4994H59.2927V11.9774C59.2927 10.1534 59.8817 8.88043 61.3637 8.88043H62.8647V6.92343Z" fill="#073D3D"/>
+                                    <path d="M66.5476 16.4994V11.2744C66.5476 9.86843 67.4596 8.84243 68.7706 8.84243C69.9676 8.84243 70.7656 9.75443 70.7656 11.0654V16.4994H73.1026V10.5714C73.1026 8.32943 71.6966 6.77143 69.5306 6.77143C68.1626 6.77143 67.0796 7.36043 66.5476 8.40543V6.92343H64.2106V16.4994H66.5476Z" fill="#073D3D"/>
+                                    <path d="M81.788 13.3074C81.541 14.2194 80.762 14.7134 79.565 14.7134C78.083 14.7134 77.095 13.7254 76.924 12.1864H83.992C84.011 11.9964 84.03 11.7114 84.03 11.3884C84.03 9.10843 82.586 6.77143 79.375 6.77143C76.24 6.77143 74.682 9.14643 74.682 11.6734C74.682 14.1814 76.43 16.6514 79.565 16.6514C81.921 16.6514 83.707 15.3404 84.068 13.3074H81.788ZM79.375 8.51943C80.762 8.51943 81.598 9.43143 81.693 10.6474H76.981C77.228 9.20343 78.064 8.51943 79.375 8.51943Z" fill="#073D3D"/>
+                                    <path d="M90.2146 11.5024L93.4256 6.92343H90.8606L88.9606 9.67843L87.0416 6.92343H84.4956L87.6876 11.5024L84.2296 16.4994H86.7186L88.9606 13.3074L91.2026 16.4994H93.6726L90.2146 11.5024Z" fill="#073D3D"/>
+                                    <path d="M101.381 6.92343V12.1484C101.381 13.5544 100.469 14.5804 99.1578 14.5804C97.9798 14.5804 97.1628 13.6684 97.1628 12.3574V6.92343H94.8448V12.8514C94.8448 15.0934 96.2508 16.6514 98.3978 16.6514C99.7658 16.6514 100.849 16.0624 101.381 15.0174V16.4994H103.718V6.92343H101.381Z" fill="#073D3D"/>
+                                    <path d="M109.268 16.6514C111.51 16.6514 112.973 15.4734 112.973 13.6684C112.973 9.33643 107.653 11.6164 107.653 9.54543C107.653 8.89943 108.204 8.51943 109.04 8.51943C109.781 8.51943 110.598 8.97543 110.731 9.86843H112.859C112.764 8.00643 111.225 6.77143 108.983 6.77143C107.007 6.77143 105.544 7.94943 105.544 9.62143C105.544 13.6684 110.788 11.6354 110.788 13.7634C110.788 14.3334 110.18 14.7894 109.268 14.7894C108.223 14.7894 107.52 14.2194 107.425 13.3074H105.297C105.411 15.3594 106.95 16.6514 109.268 16.6514Z" fill="#073D3D"/>
+                                    </svg>
+                            </a>                   
+                        </div>                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--Model Add App-->
+    <div class="modal fade" id="exampleModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content lx-app-popup">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalToggleLabel">Add/Edit App</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="lx-popup-step">
+                <div class="lx-step-one">
+                    <span class="active">1. App Description</span>
+                    <em class="active"></em>
+                </div>
+                <div class="lx-step-one">
+                    <span>2. App Setup</span>
+                    <em></em>
+                </div>
+                <div class="lx-step-one">
+                    <span>3. API Integration</span>
+                    <em></em>
+                </div>
+              </div>
+              <div class="lx-model-form">
+                  <div class="form-group">
+                    <label for="px-quintes1" class="form-title">App title</label>
+                    <input type="text" name="name" class="form-control" id="px-quintes1" placeholder="Add brand title here">
+                </div>
+                <div class="form-group">
+                    <label class="form-title">Short description</label>
+                    <textarea placeholder="Add description here"></textarea>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer lx-app-button">
+                <button class="lx-btn" data-bs-dismiss="modal">Cancel</button>
+                <button class="lx-btnvtwo" data-bs-target="#exampleModalToggle2" data-bs-toggle="modal" data-bs-dismiss="modal">Save & Continue</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lx-app-popup">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="exampleModalToggleLabel">Add/Edit App</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="lx-popup-step">
+                    <div class="lx-step-one">
+                        <span class="active">1. App Description</span>
+                        <em class="active"></em>
+                    </div>
+                    <div class="lx-step-one">
+                        <span class="active">2. App Setup</span>
+                        <em class="active"></em>
+                    </div>
+                    <div class="lx-step-one">
+                        <span>3. API Integration</span>
+                        <em></em>
+                    </div>
+                  </div>
+                  <div class="lx-model-form lx-model-formvtwo">
+                    <h6>Airtable Settings</h6>
+                      <div class="form-group">
+                        <label for="px-quintes1" class="form-title">API Key</label>
+                        <input type="text" name="name" class="form-control" id="px-quintes1" placeholder="Add brand title here">
+                    </div>   
+                    <div class="form-group">
+                        <label for="px-quintes1" class="form-title">Access Token</label>
+                        <input type="text" name="name" class="form-control" id="px-quintes1" placeholder="Add brand title here">
+                    </div>                 
+                    <div class="form-group">
+                        <label for="px-quintes1" class="form-title">Table ID</label>
+                        <input type="text" name="name" class="form-control" id="px-quintes1" placeholder="Add brand title here">
+                    </div> 
+                  </div>
+                </div>
+                <div class="modal-footer lx-app-button">
+                    <button class="lx-btn" data-bs-dismiss="modal">Cancel</button>
+                    <button class="lx-btnvtwo" data-bs-target="#exampleModalToggle3" data-bs-toggle="modal" data-bs-dismiss="modal">Save & Continue</button>
+                </div>
+            </div>
+        </div>
+      </div>
+      <div class="modal fade" id="exampleModalToggle3" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lx-app-popup">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="exampleModalToggleLabel">Add/Edit App</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="lx-popup-step">
+                    <div class="lx-step-one">
+                        <span class="active">1. App Description</span>
+                        <em class="active"></em>
+                    </div>
+                    <div class="lx-step-one">
+                        <span class="active">2. App Setup</span>
+                        <em class="active"></em>
+                    </div>
+                    <div class="lx-step-one">
+                        <span class="active">3. API Integration</span>
+                        <em class="active"></em>
+                    </div>
+                  </div>
+                  <div class="lx-model-form lx-model-formvtwo">
+                    <h6>API Integration</h6>
+                    <div class="form-group">
+                        <label for="px-quintes1" class="form-title">Select App</label>
+                        <div class="lx-selectapp">
+                            <select class="form-control lx-selectoption" id="lx-select2"
+                                name="state" data-placeholder="Sort App by">
+                                <option label="Select status"></option>
+                                <option>Alabama</option>
+                                <option>Wyoming</option>
+                                <option>Alabama</option>
+                                <option>Wyoming</option>
+                                <option>Alabama</option>
+                                <option>Wyoming</option>
+                            </select>
+                        </div>
+                    </div>   
+                    <div class="form-group">
+                        <label for="px-quintes1" class="form-title">Enter API</label>
+                        <input type="text" name="name" class="form-control" id="px-quintes1" placeholder="Add brand title here">
+                    </div>                 
+                    <div class="form-group">
+                        <label for="px-quintes1" class="form-title">Access token</label>
+                        <input type="text" name="name" class="form-control" id="px-quintes1" placeholder="Add brand title here">
+                    </div> 
+                  </div>
+                </div>
+                <div class="modal-footer lx-app-button">
+                    <button class="lx-btn" data-bs-dismiss="modal">Cancel</button>
+                    <button class="lx-btnvtwo" data-bs-target="#exampleModalToggle3" data-bs-toggle="modal" data-bs-dismiss="modal">Save & Continue</button>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <!--Model Delete App-->
+      <!-- Button trigger modal -->
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content lx-reomveapp-popup">
+        <div class="modal-body">
+          <h5>Check Before You Do ✋</h5>
+          <p>You’re going to remove the integrated app. Are you sure you want to remove it? This can’t undo once performed.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="lx-cancle" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="lx-remove">Remove</button>
+        </div>
+      </div>
+    </div>
+  </div>
+    <script src="js/vendor/bootstrap.min.js"></script>
+    <script src="js/vendor/jquery-library.js"></script>
+    <script src="js/vendor/select2.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

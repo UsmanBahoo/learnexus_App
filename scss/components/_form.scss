@@ -1,0 +1,482 @@
+.px-themeform{
+    fieldset{margin: -10px; border: 0}
+    &_wrap{@extend %flex;}   
+    &_btn{margin-top: 10px;}
+}
+.form-title{
+    display: block;
+    margin: 0 0 4px;
+    color: #051237;
+    font: 500 rem(14)/em(20,14) $body_font;
+}
+
+.form-group-wrap{
+    @extend %flex;
+}
+.form-group{
+    margin: 0;
+    width: 100%;
+    padding: 10px;
+	position:relative;  
+    .px-popupbtnarea{padding-top: 10px;}
+    &:first-child{
+        .px-form__section{
+            margin-top: -5px;
+            padding: 0;
+        }
+    }
+    &-disabled{
+        .form-title{color: getColor(text_light);}
+    }
+}
+.form-group-parent{
+    display: flex;
+    gap: 20px;
+}
+.form-group-half{width: 50%;}
+.form-group-3half{width: calc(100% / 3);}
+.form-group-4half{width: calc(100% / 4);}
+.px-inputicon{
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    &:focus,
+    .lx-selectapp select,
+    .form-control{
+        padding-left: 49px;
+    }
+    & i{
+        z-index: 1;
+        left: 20px;
+        line-height: 1;
+        font-size: 20px; 
+        position: absolute;
+        @extend %transition;
+    }
+    .select2-container--default .select2-selection--single {
+        border: 0;
+        padding-left: 30px;
+    }
+    .select2-container{
+        height: 40px;
+    }
+    .select2-container--default .select2-selection--single .select2-selection__rendered{
+        line-height: 40px;
+    }
+}
+.form-control,
+input[type="text"],
+input[type="password"],
+input[type="datetime"],
+input[type="datetime-local"],
+input[type="date"],
+input[type="month"],
+input[type="time"],
+input[type="week"],
+input[type="number"],
+input[type="email"],
+input[type="url"],
+input[type="search"],
+input[type="tel"],
+input[type="color"],
+select,
+.uneditable-input,
+textarea{
+    height: 44px;
+    @extend %p14;
+    resize: none;
+    color: #051237;
+    line-height: 18px;
+    padding: 0 12px;
+    width: 100%;
+    caret-color: #051237;;
+    background-clip: unset;
+    &::placeholder{
+        @extend %p14;
+        color: rgba(5, 18, 55, 0.32);
+    }
+    &.is-invalid{
+        border-color: #DD0430;
+        &:nth-child(n){color: #DD0430;}
+    }
+    &.is-valid{
+        border-color: #3CAB00;
+        &:nth-child(n){color: #3CAB00;}
+    }
+    &[disable]{
+        pointer-events: none;
+        background: rgba(255, 255, 255, 0.06);
+    }
+    &:hover,
+    &:focus,
+    &:focus-visible{ 
+        outline: none;
+        box-shadow: none;
+    }
+}
+.form-control-sm{height: 40px;}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+textarea.form-control{
+	resize: none;
+    height: 150px;
+    padding-top: 12px;
+}
+
+input[type="color"]::-moz-color-swatch {
+    border: none;
+}  
+input[type="color"]::-webkit-color-swatch {
+    border: none;
+}
+.lx-selectapp{
+    @extend %flex;
+    max-width: 200px;
+    align-items: center;
+    position:relative;
+    width: 100%;
+    &:before {
+        content:"\f107";
+        right: 12px;
+        z-index: 1;
+        position: absolute;
+        font-size: 15px;
+        line-height: 1;
+        color: #051237;
+        pointer-events: none;
+        font-family: 'Font Awesome 6 Pro';
+    }
+    & select{
+        appearance:none;
+        -moz-appearance:none;
+        -webkit-appearance:none; 
+        padding-right: 40px;
+        width: 100%;
+        &:focus{
+            outline: 0;
+        }
+    }
+    .form-control{padding-right: 50px;}
+    .select2-selection{
+        width: 200px;
+        margin: 0;
+        height: 32px !important;
+        border: 1px solid rgba(5, 18, 55, 0.24);
+    }
+}
+
+.px-calendar {
+    @extend .lx-selectapp;
+    &:before {
+        content: "\f133";
+    }
+}
+
+label{
+	display: block;
+	font-weight: 400;
+    font-size: em(16);
+	margin-bottom: 10px;
+    line-height: em(26,16);
+}
+form p span i {
+	top: 13px;
+	left: 16px;
+	color: #474747;
+	position: absolute;
+}
+.form-control:disabled,
+.form-control[readonly]{
+    border: 0;
+    pointer-events: none;
+    color: rgba(255, 255, 255, 0.32);
+    background: rgba(255, 255, 255, 0.06);
+}
+/* Theme Custom CheckBox Radio */
+.px-checkbox{
+    input{
+        display: none;
+        &[type="checkbox"]{
+            + label{
+                &::before{
+                    flex: none;
+                    display: flex;
+                    content: '';
+                    width: 18px;
+                    height: 18px;
+                    font-size: 10px;
+                    margin-right: 10px;
+                    border-radius: 4px;
+                    align-items: center;
+                    justify-content: center;
+                    border: 2px solid rgba(5, 18, 55, 0.24);
+                }
+            }
+            &:checked{
+                + label{
+                    &::before{
+                        content: "\f00c";
+                        border-color: #F15A24;
+                        background: #F15A24;
+                        font-family: "Font Awesome 6 Pro";
+                    }
+                }
+            }
+        }
+    }
+    label{
+        margin: 0;
+        display: flex;
+        align-items: center;
+        @extend %p14;
+        font-weight: 500;
+        cursor: pointer;
+        a{margin: 0 0 0 6px;}
+    }
+}
+.px-checkbox-lg{
+    @extend .px-checkbox;
+    input{
+        &[type="checkbox"]{
+            + label{
+                &::before{
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+        }
+    }
+    label{
+        font: 400 1rem/1.5em "Nunito" !important;
+        color: getColor(text_color);
+        
+    }
+
+}
+.px-placeholderholder{
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+    [required]{
+        + .px-placeholder{
+            em{display: inline;}
+        }
+    }
+    textarea{
+        + .px-placeholder{
+            top: 12px;
+            white-space :normal;
+            left: 21px;
+        }
+    }
+}
+.px-placeholder{
+    position: absolute;
+    left: 21px;
+    @extend %p15;
+    white-space: nowrap;
+    pointer-events: none;
+    span{color: getColor(text_light)}
+    em{
+        font-style: normal;
+        color: #DD0430;
+        display: none;
+    }
+}
+.px-form_holder{
+    display: flex;
+    align-items: center;
+}
+// SELECT2 SIMPLE START
+.select2-container--open .select2-dropdown--below,
+.select2-dropdown{
+    padding: 10px;
+    filter: drop-shadow(0px 5px 6px rgba(0, 0, 0, 0.04)) drop-shadow(0px 3px 16px rgba(0, 0, 0, 0.04));
+    border-radius: 0 0 10px 10px !important;
+    min-width: 180px !important;
+    margin-top: 10px;
+    width: auto;
+}
+.select2-search--dropdown{
+    padding: 0;
+    margin: 0 0 10px;
+    position: relative;
+    &::after{
+        top: 10px;
+        left: 10px;
+        z-index: 1;
+        content: "\f002";
+        font-size: 15px;
+        line-height: 1;
+        position: absolute;
+        color: #051237;
+        pointer-events: none;
+        font-family: "Font Awesome 6 Pro";
+    }
+}
+.select2-container--default .select2-results>.select2-results__options{
+    max-height: 250px;
+}
+.select2-container--default .select2-search--dropdown {
+    position: relative;
+}
+.select2-container--default .select2-search--dropdown .select2-search__field{
+    outline: none; 
+    height: 36px;
+    border-radius: 4px;
+    padding: 0 40px;
+    position: relative;
+    color: #051237;
+} 
+.select2-container--open .select2-dropdown--below{
+    background-color: #FFFFFF;
+    z-index: 99999;
+    margin-top: 0;
+}
+.select2-container--default .select2-results__option{@extend %transition;}
+.select2-container--default .select2-results__option[aria-selected=true]{background:transparent;}
+.select2-results__option[aria-selected]{
+    @extend %h6;
+    line-height: 22px;
+    color: #051237;
+    padding: 10px 15px;
+}
+.select2-container--default .select2-results__option--highlighted[aria-selected]{
+    color: #051237;
+    background: rgba(5, 18, 55, 0.04);
+}
+.select2-selection__arrow{
+    display: none;
+}
+.select2-container--default .select2-selection--single{
+    height: auto;
+    cursor: pointer;
+    &:focus{outline: 0;}
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered{
+    font: 500 rem(14)/em(20,14) $body_font;
+    line-height: 32px;
+    .select2-selection__placeholder{
+        color: getColor(text_light);
+    }
+}
+.select2-container{
+    width: 100% !important;
+}
+.select2-container .select2-selection--single .select2-selection__rendered{
+    padding: 0 20px;
+    @extend %p15;
+    padding-right: 40px;
+}
+.select2-container--default .select2-selection--single .select2-selection__clear{display: none;}
+.select2-results__option{list-style: none;}
+// SELECT2 SIMPLE END
+// SELECT2 MULTIPLE START
+// .select2-container--focus{box-shadow: $drop_shadows_lightest}
+.select2-container--default .select2-selection--multiple,
+.select2-container--default.select2-container--focus .select2-selection--multiple{
+    @extend %flex;
+    // border-color: $primary_font_color;
+    min-height: 44px;
+    border-radius: 4px;
+    padding-bottom: 5px;
+}
+.select2-container--default .select2-selection--multiple .select2-selection__rendered{
+    position: relative;
+    @extend %flex;
+    padding: 0 20px;
+    height: inherit;
+    &:after{
+        content: "\e64b";
+        position: absolute;
+        right: 20px;
+        top: 0;
+        font-size: 14px;
+        line-height: 36px;
+        font-family: themify;
+        color: #999;
+    }
+}
+.px-eyeicon{
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    .form-control{
+        padding-right: 40px;
+    }
+    a{
+        right: 12px;
+        font-size: 15px;
+        position: absolute;
+        @extend %transition;
+        color: #ddd;
+        &.px-showpassword,
+        &.px-showpassword{
+            i:before{
+                content: "\f06e";
+            }
+        }
+    }
+}
+//custom radio styling
+.px-radiobtn{
+    + .px-radiobtn{
+        margin-top: 6px;
+    }
+    [type="radio"]{
+        display: none;
+    }
+    label{
+        margin: 0;
+        gap: 10px;
+        @extend %p14;
+        @extend %flex;
+        cursor: pointer;
+        font-weight: 500;
+        position: relative;
+        align-items: center;
+    }
+     label:before{
+        content: "";
+        width: 18px;
+        height: 18px;
+        border-radius: 100%;
+        display: inline-block;
+        border: 2px solid #5AC994;
+    }
+    label:after {
+        left: 4px;
+        content: "";
+        width: 10px;
+        height: 10px;
+        position: absolute;
+        border-radius: 100%;
+        background: #5AC994;
+        transition: all 0.2s ease;
+        -webkit-transition: all 0.2s ease;
+    }
+    [type="radio"]:not(:checked) + label:after {
+        opacity: 0;
+        transform: scale(0);
+        -webkit-transform: scale(0);
+    }
+    [type="radio"]:checked + label:after {
+        opacity: 1; 
+        transform: scale(1);
+        -webkit-transform: scale(1);
+    }
+    [type="radio"]:checked + label:before{
+        border: 2px solid #5AC994;
+    }
+}
+.noUi-connect{
+    background-color: #B1F033;
+}

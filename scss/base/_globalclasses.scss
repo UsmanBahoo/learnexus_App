@@ -1,0 +1,16 @@
+body{
+    background: $body_bg;
+}
+main{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.theme-container{
+    width: 100%;
+    max-width: 1296px;
+    &_wide{
+        padding-left: 12px;
+        padding-right: 12px;
+        max-width: 100%;
+    }
+} 

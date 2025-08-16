@@ -1,0 +1,85 @@
+.lx-signup-section{
+    width: 100%;
+    max-width: 620px;
+    background-color: #FFFFFF;
+    .lx-footer{
+        border: 0;
+    }
+}
+.lx-signup-part{
+    display: flex;
+    padding: 110px;
+    flex-direction: column;
+    justify-content: center;
+    height: calc(100vh - 60px);
+    h4{
+        margin: 0;
+        color: #051237;
+        text-align: center;
+        font: 800 rem(24)/em(36,24) $heading_font;
+    }
+}
+.lx-signup-text{
+    @extend %p16;
+    display: block;
+    margin-top: 6px;
+    text-align: center;
+    color: rgba(5, 18, 55, 0.76);
+}
+.lx-signin-form{
+    margin-top: 30px;
+    .form-group{
+        padding: 0;
+        & + .form-group{
+            margin-top: 20px;
+        }
+        .lx-app-addbutton{
+            padding: 12px 24px;
+            justify-content: center;
+        }
+    } 
+}
+.lx-signup{
+    display: flex;
+}
+.lx-signup-image{
+    width: 100%;
+    display: flex;
+    position: relative;
+    align-items: center;
+    background: #073D3D;
+    justify-content: center;
+    .lx-top-img{
+        top: 0;
+        right: 0;
+        position: absolute;
+    }
+    .lx-bottom-img{
+        left: 0;
+        bottom: 0;
+        position: absolute;
+    }
+}
+.lx-signin-content{
+    h3{
+        margin: 0;
+        color: #FFFFFF;
+        text-align: center;
+        font: 800 rem(30)/em(40,30) $heading_font;
+    }
+    span{
+        display: block;
+        margin-top: 6px;
+        color: #F8EE00;
+        text-align: center;
+        font: 500 rem(20)/em(32,20) $body_font;
+    }
+}
+.lx-signin-logo{
+    margin: auto;
+    display: block;
+}
+.lx-signin-image{
+    display: block;
+    margin: 80px auto;
+}

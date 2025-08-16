@@ -1,0 +1,56 @@
+.lx-footer{
+    padding: 17.5px 0;
+    background-color: #FFFFFF;
+    border-top: 1px solid rgba(5, 18, 55, 0.08);
+}
+.lx-footer-details{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lx-footer-logo{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    span{
+        @extend %p14;
+        display: block;
+        color: rgba(5, 18, 55, 0.76);
+    }
+}
+.lx-footer-nav{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    span{
+        @extend %p14;
+        display: block;
+        color: rgba(5, 18, 55, 0.76);
+    }
+}
+// .lx-footer-list{
+//     margin: 0;
+//     padding: 0;
+//     display: flex;
+//     list-style: none;
+//     position: relative;
+//     align-items: center;
+//     li{
+//         margin: 0 10px;
+//         a{
+//             @extend %transition;
+//             text-decoration: none;
+//             color: rgba(5, 18, 55, 0.6);
+//             font: 500 rem(14)/em(20,14) $body_font;
+//             &:hover{
+//                 color: rgba(5, 18, 55, 0.88);
+//             }
+//         }
+//         &::after{
+//             top: -6px;
+//             content: "\2e";
+//             position: absolute;
+//             color: rgba(5, 18, 55, 0.6);
+//         }
+//     }
+// }
